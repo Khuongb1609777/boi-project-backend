@@ -1,0 +1,2599 @@
+{
+  "categories": [
+    {
+      "id": "hair-accessories",
+      "title": {
+        "en": "Hair Accessories",
+        "vi": "Phụ kiện tóc"
+      },
+      "img": "https://images.unsplash.com/photo-1518891775351-2402450bb43c?q=80&w=2000&auto=format&fit=crop"
+    },
+    {
+      "id": "jewelry",
+      "title": {
+        "en": "Jewelry / Accessories",
+        "vi": "Trang sức / Phụ kiện"
+      },
+      "img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=2070&auto=format&fit=crop"
+    },
+    {
+      "id": "phone-accessories",
+      "title": {
+        "en": "Phone Accessories",
+        "vi": "Phụ điện điện thoại"
+      },
+      "img": "https://images.unsplash.com/photo-1592890288564-76628a30a657?q=80&w=2076&auto=format&fit=crop"
+    },
+    {
+      "id": "personal-accessories",
+      "title": {
+        "en": "Personal Accessories",
+        "vi": "Phụ kiện cá nhân"
+      },
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=2069&auto=format&fit=crop"
+    },
+    {
+      "id": "stationery",
+      "title": {
+        "en": "Stationery",
+        "vi": "Văn phòng phẩm"
+      },
+      "img": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?q=80&w=2072&auto=format&fit=crop"
+    },
+    {
+      "id": "cosmetics",
+      "title": {
+        "en": "Cosmetics",
+        "vi": "Mỹ phẩm"
+      },
+      "img": "https://images.unsplash.com/photo-1596462502278-27bfaf41039a?q=80&w=1915&auto=format&fit=crop"
+    },
+    {
+      "id": "gifts",
+      "title": {
+        "en": "Gifts",
+        "vi": "Quà tặng"
+      },
+      "img": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=2070&auto=format&fit=crop"
+    },
+    {
+      "id": "clothing-accessories",
+      "title": {
+        "en": "Clothing Accessories",
+        "vi": "Phụ kiện thời trang"
+      },
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=2102&auto=format&fit=crop"
+    },
+    {
+      "id": "handmade",
+      "title": {
+        "en": "Handmade Crafts",
+        "vi": "Đồ thủ công"
+      },
+      "img": "https://images.unsplash.com/photo-1528699633788-424224dc89b5?q=80&w=2070&auto=format&fit=crop"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": {
+        "en": "Hair Hairclip 1",
+        "vi": "Phụ kẹp tóc 1"
+      },
+      "price": "$16.98",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1629731633512-421731633512?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable hairclip from our Hair Accessories collection.",
+        "vi": "Đây là một món kẹp tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "en": "Hair Headband 2",
+        "vi": "Phụ băng đô 2"
+      },
+      "price": "$20.89",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1601612711684-118492c2b3e8?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable headband from our Hair Accessories collection.",
+        "vi": "Đây là một món băng đô cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "en": "Hair Bow 3",
+        "vi": "Phụ nơ 3"
+      },
+      "price": "$15.06",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-15600149028a9-06390119583b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bow from our Hair Accessories collection.",
+        "vi": "Đây là một món nơ cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "en": "Hair Scrunchie 4",
+        "vi": "Phụ dây buộc tóc 4"
+      },
+      "price": "$13.25",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1518891775351-2402450bb43c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scrunchie from our Hair Accessories collection.",
+        "vi": "Đây là một món dây buộc tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "en": "Hair Hairclip 5",
+        "vi": "Phụ kẹp tóc 5"
+      },
+      "price": "$10.86",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1629731633512-421731633512?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable hairclip from our Hair Accessories collection.",
+        "vi": "Đây là một món kẹp tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "en": "Hair Headband 6",
+        "vi": "Phụ băng đô 6"
+      },
+      "price": "$16.61",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1601612711684-118492c2b3e8?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable headband from our Hair Accessories collection.",
+        "vi": "Đây là một món băng đô cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "en": "Hair Bow 7",
+        "vi": "Phụ nơ 7"
+      },
+      "price": "$8.28",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-15600149028a9-06390119583b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bow from our Hair Accessories collection.",
+        "vi": "Đây là một món nơ cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "en": "Hair Scrunchie 8",
+        "vi": "Phụ dây buộc tóc 8"
+      },
+      "price": "$4.49",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1518891775351-2402450bb43c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scrunchie from our Hair Accessories collection.",
+        "vi": "Đây là một món dây buộc tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "en": "Hair Hairclip 9",
+        "vi": "Phụ kẹp tóc 9"
+      },
+      "price": "$18.63",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1629731633512-421731633512?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable hairclip from our Hair Accessories collection.",
+        "vi": "Đây là một món kẹp tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "en": "Hair Headband 10",
+        "vi": "Phụ băng đô 10"
+      },
+      "price": "$5.47",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1601612711684-118492c2b3e8?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable headband from our Hair Accessories collection.",
+        "vi": "Đây là một món băng đô cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 11,
+      "name": {
+        "en": "Hair Bow 11",
+        "vi": "Phụ nơ 11"
+      },
+      "price": "$21.77",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-15600149028a9-06390119583b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bow from our Hair Accessories collection.",
+        "vi": "Đây là một món nơ cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 12,
+      "name": {
+        "en": "Hair Scrunchie 12",
+        "vi": "Phụ dây buộc tóc 12"
+      },
+      "price": "$8.21",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1518891775351-2402450bb43c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scrunchie from our Hair Accessories collection.",
+        "vi": "Đây là một món dây buộc tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 13,
+      "name": {
+        "en": "Hair Hairclip 13",
+        "vi": "Phụ kẹp tóc 13"
+      },
+      "price": "$8.09",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1629731633512-421731633512?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable hairclip from our Hair Accessories collection.",
+        "vi": "Đây là một món kẹp tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 14,
+      "name": {
+        "en": "Hair Headband 14",
+        "vi": "Phụ băng đô 14"
+      },
+      "price": "$12.86",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1601612711684-118492c2b3e8?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable headband from our Hair Accessories collection.",
+        "vi": "Đây là một món băng đô cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 15,
+      "name": {
+        "en": "Hair Bow 15",
+        "vi": "Phụ nơ 15"
+      },
+      "price": "$12.30",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-15600149028a9-06390119583b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bow from our Hair Accessories collection.",
+        "vi": "Đây là một món nơ cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 16,
+      "name": {
+        "en": "Hair Scrunchie 16",
+        "vi": "Phụ dây buộc tóc 16"
+      },
+      "price": "$12.15",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1518891775351-2402450bb43c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scrunchie from our Hair Accessories collection.",
+        "vi": "Đây là một món dây buộc tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 17,
+      "name": {
+        "en": "Hair Hairclip 17",
+        "vi": "Phụ kẹp tóc 17"
+      },
+      "price": "$13.18",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1629731633512-421731633512?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable hairclip from our Hair Accessories collection.",
+        "vi": "Đây là một món kẹp tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 18,
+      "name": {
+        "en": "Hair Headband 18",
+        "vi": "Phụ băng đô 18"
+      },
+      "price": "$14.41",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1601612711684-118492c2b3e8?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable headband from our Hair Accessories collection.",
+        "vi": "Đây là một món băng đô cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 19,
+      "name": {
+        "en": "Hair Bow 19",
+        "vi": "Phụ nơ 19"
+      },
+      "price": "$6.00",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-15600149028a9-06390119583b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bow from our Hair Accessories collection.",
+        "vi": "Đây là một món nơ cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 20,
+      "name": {
+        "en": "Hair Scrunchie 20",
+        "vi": "Phụ dây buộc tóc 20"
+      },
+      "price": "$13.11",
+      "category": "hair-accessories",
+      "img": "https://images.unsplash.com/photo-1518891775351-2402450bb43c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scrunchie from our Hair Accessories collection.",
+        "vi": "Đây là một món dây buộc tóc cực kỳ đáng yêu từ bộ sưu tập Phụ kiện tóc của chúng mình."
+      }
+    },
+    {
+      "id": 21,
+      "name": {
+        "en": "Jewelry Necklace 1",
+        "vi": "Trang vòng cổ 1"
+      },
+      "price": "$6.51",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1611591437281-0d7ae73a840c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable necklace from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng cổ cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 22,
+      "name": {
+        "en": "Jewelry Ring 2",
+        "vi": "Trang nhẫn 2"
+      },
+      "price": "$3.38",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1605100804763-289b67f13c6a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable ring from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món nhẫn cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 23,
+      "name": {
+        "en": "Jewelry Bracelet 3",
+        "vi": "Trang vòng tay 3"
+      },
+      "price": "$15.51",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1599643478524-df4d9eb0df8a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bracelet from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng tay cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 24,
+      "name": {
+        "en": "Jewelry Earrings 4",
+        "vi": "Trang bông tai 4"
+      },
+      "price": "$9.04",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable earrings from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món bông tai cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 25,
+      "name": {
+        "en": "Jewelry Necklace 5",
+        "vi": "Trang vòng cổ 5"
+      },
+      "price": "$6.76",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1611591437281-0d7ae73a840c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable necklace from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng cổ cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 26,
+      "name": {
+        "en": "Jewelry Ring 6",
+        "vi": "Trang nhẫn 6"
+      },
+      "price": "$9.69",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1605100804763-289b67f13c6a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable ring from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món nhẫn cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 27,
+      "name": {
+        "en": "Jewelry Bracelet 7",
+        "vi": "Trang vòng tay 7"
+      },
+      "price": "$16.91",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1599643478524-df4d9eb0df8a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bracelet from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng tay cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 28,
+      "name": {
+        "en": "Jewelry Earrings 8",
+        "vi": "Trang bông tai 8"
+      },
+      "price": "$6.69",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable earrings from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món bông tai cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 29,
+      "name": {
+        "en": "Jewelry Necklace 9",
+        "vi": "Trang vòng cổ 9"
+      },
+      "price": "$9.63",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1611591437281-0d7ae73a840c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable necklace from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng cổ cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 30,
+      "name": {
+        "en": "Jewelry Ring 10",
+        "vi": "Trang nhẫn 10"
+      },
+      "price": "$5.32",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1605100804763-289b67f13c6a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable ring from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món nhẫn cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 31,
+      "name": {
+        "en": "Jewelry Bracelet 11",
+        "vi": "Trang vòng tay 11"
+      },
+      "price": "$6.84",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1599643478524-df4d9eb0df8a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bracelet from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng tay cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 32,
+      "name": {
+        "en": "Jewelry Earrings 12",
+        "vi": "Trang bông tai 12"
+      },
+      "price": "$19.15",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable earrings from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món bông tai cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 33,
+      "name": {
+        "en": "Jewelry Necklace 13",
+        "vi": "Trang vòng cổ 13"
+      },
+      "price": "$8.87",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1611591437281-0d7ae73a840c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable necklace from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng cổ cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 34,
+      "name": {
+        "en": "Jewelry Ring 14",
+        "vi": "Trang nhẫn 14"
+      },
+      "price": "$21.37",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1605100804763-289b67f13c6a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable ring from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món nhẫn cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 35,
+      "name": {
+        "en": "Jewelry Bracelet 15",
+        "vi": "Trang vòng tay 15"
+      },
+      "price": "$22.41",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1599643478524-df4d9eb0df8a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bracelet from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng tay cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 36,
+      "name": {
+        "en": "Jewelry Earrings 16",
+        "vi": "Trang bông tai 16"
+      },
+      "price": "$22.10",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable earrings from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món bông tai cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 37,
+      "name": {
+        "en": "Jewelry Necklace 17",
+        "vi": "Trang vòng cổ 17"
+      },
+      "price": "$9.93",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1611591437281-0d7ae73a840c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable necklace from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng cổ cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 38,
+      "name": {
+        "en": "Jewelry Ring 18",
+        "vi": "Trang nhẫn 18"
+      },
+      "price": "$7.75",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1605100804763-289b67f13c6a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable ring from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món nhẫn cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 39,
+      "name": {
+        "en": "Jewelry Bracelet 19",
+        "vi": "Trang vòng tay 19"
+      },
+      "price": "$20.80",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1599643478524-df4d9eb0df8a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable bracelet from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món vòng tay cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 40,
+      "name": {
+        "en": "Jewelry Earrings 20",
+        "vi": "Trang bông tai 20"
+      },
+      "price": "$18.90",
+      "category": "jewelry",
+      "img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable earrings from our Jewelry / Accessories collection.",
+        "vi": "Đây là một món bông tai cực kỳ đáng yêu từ bộ sưu tập Trang sức / Phụ kiện của chúng mình."
+      }
+    },
+    {
+      "id": 41,
+      "name": {
+        "en": "Phone Phonestrap 1",
+        "vi": "Phụ dây treo 1"
+      },
+      "price": "$17.15",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1621508687799-a95573489953?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonestrap from our Phone Accessories collection.",
+        "vi": "Đây là một món dây treo cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 42,
+      "name": {
+        "en": "Phone Popsocket 2",
+        "vi": "Phụ giá đỡ 2"
+      },
+      "price": "$9.08",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1603539947846-9f379f8fa510?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable popsocket from our Phone Accessories collection.",
+        "vi": "Đây là một món giá đỡ cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 43,
+      "name": {
+        "en": "Phone Stand 3",
+        "vi": "Phụ đế 3"
+      },
+      "price": "$10.24",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1586940801833-286a1df881db?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stand from our Phone Accessories collection.",
+        "vi": "Đây là một món đế cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 44,
+      "name": {
+        "en": "Phone Phonecase 4",
+        "vi": "Phụ ốp lưng 4"
+      },
+      "price": "$8.59",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1592890288564-76628a30a657?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonecase from our Phone Accessories collection.",
+        "vi": "Đây là một món ốp lưng cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 45,
+      "name": {
+        "en": "Phone Phonestrap 5",
+        "vi": "Phụ dây treo 5"
+      },
+      "price": "$11.09",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1621508687799-a95573489953?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonestrap from our Phone Accessories collection.",
+        "vi": "Đây là một món dây treo cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 46,
+      "name": {
+        "en": "Phone Popsocket 6",
+        "vi": "Phụ giá đỡ 6"
+      },
+      "price": "$3.82",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1603539947846-9f379f8fa510?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable popsocket from our Phone Accessories collection.",
+        "vi": "Đây là một món giá đỡ cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 47,
+      "name": {
+        "en": "Phone Stand 7",
+        "vi": "Phụ đế 7"
+      },
+      "price": "$8.62",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1586940801833-286a1df881db?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stand from our Phone Accessories collection.",
+        "vi": "Đây là một món đế cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 48,
+      "name": {
+        "en": "Phone Phonecase 8",
+        "vi": "Phụ ốp lưng 8"
+      },
+      "price": "$9.03",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1592890288564-76628a30a657?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonecase from our Phone Accessories collection.",
+        "vi": "Đây là một món ốp lưng cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 49,
+      "name": {
+        "en": "Phone Phonestrap 9",
+        "vi": "Phụ dây treo 9"
+      },
+      "price": "$6.30",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1621508687799-a95573489953?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonestrap from our Phone Accessories collection.",
+        "vi": "Đây là một món dây treo cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 50,
+      "name": {
+        "en": "Phone Popsocket 10",
+        "vi": "Phụ giá đỡ 10"
+      },
+      "price": "$9.15",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1603539947846-9f379f8fa510?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable popsocket from our Phone Accessories collection.",
+        "vi": "Đây là một món giá đỡ cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 51,
+      "name": {
+        "en": "Phone Stand 11",
+        "vi": "Phụ đế 11"
+      },
+      "price": "$17.97",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1586940801833-286a1df881db?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stand from our Phone Accessories collection.",
+        "vi": "Đây là một món đế cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 52,
+      "name": {
+        "en": "Phone Phonecase 12",
+        "vi": "Phụ ốp lưng 12"
+      },
+      "price": "$20.04",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1592890288564-76628a30a657?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonecase from our Phone Accessories collection.",
+        "vi": "Đây là một món ốp lưng cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 53,
+      "name": {
+        "en": "Phone Phonestrap 13",
+        "vi": "Phụ dây treo 13"
+      },
+      "price": "$16.91",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1621508687799-a95573489953?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonestrap from our Phone Accessories collection.",
+        "vi": "Đây là một món dây treo cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 54,
+      "name": {
+        "en": "Phone Popsocket 14",
+        "vi": "Phụ giá đỡ 14"
+      },
+      "price": "$4.71",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1603539947846-9f379f8fa510?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable popsocket from our Phone Accessories collection.",
+        "vi": "Đây là một món giá đỡ cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 55,
+      "name": {
+        "en": "Phone Stand 15",
+        "vi": "Phụ đế 15"
+      },
+      "price": "$5.34",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1586940801833-286a1df881db?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stand from our Phone Accessories collection.",
+        "vi": "Đây là một món đế cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 56,
+      "name": {
+        "en": "Phone Phonecase 16",
+        "vi": "Phụ ốp lưng 16"
+      },
+      "price": "$12.50",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1592890288564-76628a30a657?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonecase from our Phone Accessories collection.",
+        "vi": "Đây là một món ốp lưng cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 57,
+      "name": {
+        "en": "Phone Phonestrap 17",
+        "vi": "Phụ dây treo 17"
+      },
+      "price": "$16.71",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1621508687799-a95573489953?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonestrap from our Phone Accessories collection.",
+        "vi": "Đây là một món dây treo cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 58,
+      "name": {
+        "en": "Phone Popsocket 18",
+        "vi": "Phụ giá đỡ 18"
+      },
+      "price": "$16.98",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1603539947846-9f379f8fa510?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable popsocket from our Phone Accessories collection.",
+        "vi": "Đây là một món giá đỡ cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 59,
+      "name": {
+        "en": "Phone Stand 19",
+        "vi": "Phụ đế 19"
+      },
+      "price": "$15.97",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1586940801833-286a1df881db?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stand from our Phone Accessories collection.",
+        "vi": "Đây là một món đế cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 60,
+      "name": {
+        "en": "Phone Phonecase 20",
+        "vi": "Phụ ốp lưng 20"
+      },
+      "price": "$8.15",
+      "category": "phone-accessories",
+      "img": "https://images.unsplash.com/photo-1592890288564-76628a30a657?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable phonecase from our Phone Accessories collection.",
+        "vi": "Đây là một món ốp lưng cực kỳ đáng yêu từ bộ sưu tập Phụ điện điện thoại của chúng mình."
+      }
+    },
+    {
+      "id": 61,
+      "name": {
+        "en": "Personal Wallet 1",
+        "vi": "Phụ ví 1"
+      },
+      "price": "$4.04",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1590874103328-e300bd1b83d9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable wallet from our Personal Accessories collection.",
+        "vi": "Đây là một món ví cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 62,
+      "name": {
+        "en": "Personal Pouch 2",
+        "vi": "Phụ túi đựng 2"
+      },
+      "price": "$10.44",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584916201218-c214c7743d83?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pouch from our Personal Accessories collection.",
+        "vi": "Đây là một món túi đựng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 63,
+      "name": {
+        "en": "Personal Comb 3",
+        "vi": "Phụ lược 3"
+      },
+      "price": "$22.07",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1601124447447-0e9e24022874?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable comb from our Personal Accessories collection.",
+        "vi": "Đây là một món lược cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 64,
+      "name": {
+        "en": "Personal Mirror 4",
+        "vi": "Phụ gương 4"
+      },
+      "price": "$10.41",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable mirror from our Personal Accessories collection.",
+        "vi": "Đây là một món gương cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 65,
+      "name": {
+        "en": "Personal Wallet 5",
+        "vi": "Phụ ví 5"
+      },
+      "price": "$5.53",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1590874103328-e300bd1b83d9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable wallet from our Personal Accessories collection.",
+        "vi": "Đây là một món ví cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 66,
+      "name": {
+        "en": "Personal Pouch 6",
+        "vi": "Phụ túi đựng 6"
+      },
+      "price": "$17.14",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584916201218-c214c7743d83?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pouch from our Personal Accessories collection.",
+        "vi": "Đây là một món túi đựng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 67,
+      "name": {
+        "en": "Personal Comb 7",
+        "vi": "Phụ lược 7"
+      },
+      "price": "$9.07",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1601124447447-0e9e24022874?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable comb from our Personal Accessories collection.",
+        "vi": "Đây là một món lược cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 68,
+      "name": {
+        "en": "Personal Mirror 8",
+        "vi": "Phụ gương 8"
+      },
+      "price": "$8.82",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable mirror from our Personal Accessories collection.",
+        "vi": "Đây là một món gương cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 69,
+      "name": {
+        "en": "Personal Wallet 9",
+        "vi": "Phụ ví 9"
+      },
+      "price": "$8.65",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1590874103328-e300bd1b83d9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable wallet from our Personal Accessories collection.",
+        "vi": "Đây là một món ví cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 70,
+      "name": {
+        "en": "Personal Pouch 10",
+        "vi": "Phụ túi đựng 10"
+      },
+      "price": "$6.40",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584916201218-c214c7743d83?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pouch from our Personal Accessories collection.",
+        "vi": "Đây là một món túi đựng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 71,
+      "name": {
+        "en": "Personal Comb 11",
+        "vi": "Phụ lược 11"
+      },
+      "price": "$21.30",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1601124447447-0e9e24022874?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable comb from our Personal Accessories collection.",
+        "vi": "Đây là một món lược cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 72,
+      "name": {
+        "en": "Personal Mirror 12",
+        "vi": "Phụ gương 12"
+      },
+      "price": "$6.87",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable mirror from our Personal Accessories collection.",
+        "vi": "Đây là một món gương cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 73,
+      "name": {
+        "en": "Personal Wallet 13",
+        "vi": "Phụ ví 13"
+      },
+      "price": "$12.29",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1590874103328-e300bd1b83d9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable wallet from our Personal Accessories collection.",
+        "vi": "Đây là một món ví cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 74,
+      "name": {
+        "en": "Personal Pouch 14",
+        "vi": "Phụ túi đựng 14"
+      },
+      "price": "$22.87",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584916201218-c214c7743d83?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pouch from our Personal Accessories collection.",
+        "vi": "Đây là một món túi đựng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 75,
+      "name": {
+        "en": "Personal Comb 15",
+        "vi": "Phụ lược 15"
+      },
+      "price": "$13.09",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1601124447447-0e9e24022874?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable comb from our Personal Accessories collection.",
+        "vi": "Đây là một món lược cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 76,
+      "name": {
+        "en": "Personal Mirror 16",
+        "vi": "Phụ gương 16"
+      },
+      "price": "$5.82",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable mirror from our Personal Accessories collection.",
+        "vi": "Đây là một món gương cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 77,
+      "name": {
+        "en": "Personal Wallet 17",
+        "vi": "Phụ ví 17"
+      },
+      "price": "$22.99",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1590874103328-e300bd1b83d9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable wallet from our Personal Accessories collection.",
+        "vi": "Đây là một món ví cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 78,
+      "name": {
+        "en": "Personal Pouch 18",
+        "vi": "Phụ túi đựng 18"
+      },
+      "price": "$15.81",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584916201218-c214c7743d83?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pouch from our Personal Accessories collection.",
+        "vi": "Đây là một món túi đựng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 79,
+      "name": {
+        "en": "Personal Comb 19",
+        "vi": "Phụ lược 19"
+      },
+      "price": "$14.74",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1601124447447-0e9e24022874?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable comb from our Personal Accessories collection.",
+        "vi": "Đây là một món lược cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 80,
+      "name": {
+        "en": "Personal Mirror 20",
+        "vi": "Phụ gương 20"
+      },
+      "price": "$15.75",
+      "category": "personal-accessories",
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable mirror from our Personal Accessories collection.",
+        "vi": "Đây là một món gương cực kỳ đáng yêu từ bộ sưu tập Phụ kiện cá nhân của chúng mình."
+      }
+    },
+    {
+      "id": 81,
+      "name": {
+        "en": "Stationery Pen 1",
+        "vi": "Văn bút 1"
+      },
+      "price": "$20.83",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1572375992501-44755b4ee3f7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pen from our Stationery collection.",
+        "vi": "Đây là một món bút cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 82,
+      "name": {
+        "en": "Stationery Notebook 2",
+        "vi": "Văn sổ tay 2"
+      },
+      "price": "$18.39",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1568205612837-5e1430ad1224?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable notebook from our Stationery collection.",
+        "vi": "Đây là một món sổ tay cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 83,
+      "name": {
+        "en": "Stationery Washi 3",
+        "vi": "Văn băng dính 3"
+      },
+      "price": "$22.62",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1531346878377-f9be2c47bd80?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable washi from our Stationery collection.",
+        "vi": "Đây là một món băng dính cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 84,
+      "name": {
+        "en": "Stationery Stickers 4",
+        "vi": "Văn hình dán 4"
+      },
+      "price": "$12.57",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stickers from our Stationery collection.",
+        "vi": "Đây là một món hình dán cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 85,
+      "name": {
+        "en": "Stationery Pen 5",
+        "vi": "Văn bút 5"
+      },
+      "price": "$4.20",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1572375992501-44755b4ee3f7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pen from our Stationery collection.",
+        "vi": "Đây là một món bút cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 86,
+      "name": {
+        "en": "Stationery Notebook 6",
+        "vi": "Văn sổ tay 6"
+      },
+      "price": "$17.33",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1568205612837-5e1430ad1224?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable notebook from our Stationery collection.",
+        "vi": "Đây là một món sổ tay cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 87,
+      "name": {
+        "en": "Stationery Washi 7",
+        "vi": "Văn băng dính 7"
+      },
+      "price": "$21.44",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1531346878377-f9be2c47bd80?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable washi from our Stationery collection.",
+        "vi": "Đây là một món băng dính cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 88,
+      "name": {
+        "en": "Stationery Stickers 8",
+        "vi": "Văn hình dán 8"
+      },
+      "price": "$7.88",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stickers from our Stationery collection.",
+        "vi": "Đây là một món hình dán cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 89,
+      "name": {
+        "en": "Stationery Pen 9",
+        "vi": "Văn bút 9"
+      },
+      "price": "$5.12",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1572375992501-44755b4ee3f7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pen from our Stationery collection.",
+        "vi": "Đây là một món bút cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 90,
+      "name": {
+        "en": "Stationery Notebook 10",
+        "vi": "Văn sổ tay 10"
+      },
+      "price": "$6.67",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1568205612837-5e1430ad1224?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable notebook from our Stationery collection.",
+        "vi": "Đây là một món sổ tay cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 91,
+      "name": {
+        "en": "Stationery Washi 11",
+        "vi": "Văn băng dính 11"
+      },
+      "price": "$22.93",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1531346878377-f9be2c47bd80?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable washi from our Stationery collection.",
+        "vi": "Đây là một món băng dính cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 92,
+      "name": {
+        "en": "Stationery Stickers 12",
+        "vi": "Văn hình dán 12"
+      },
+      "price": "$21.30",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stickers from our Stationery collection.",
+        "vi": "Đây là một món hình dán cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 93,
+      "name": {
+        "en": "Stationery Pen 13",
+        "vi": "Văn bút 13"
+      },
+      "price": "$13.14",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1572375992501-44755b4ee3f7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pen from our Stationery collection.",
+        "vi": "Đây là một món bút cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 94,
+      "name": {
+        "en": "Stationery Notebook 14",
+        "vi": "Văn sổ tay 14"
+      },
+      "price": "$12.33",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1568205612837-5e1430ad1224?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable notebook from our Stationery collection.",
+        "vi": "Đây là một món sổ tay cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 95,
+      "name": {
+        "en": "Stationery Washi 15",
+        "vi": "Văn băng dính 15"
+      },
+      "price": "$21.47",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1531346878377-f9be2c47bd80?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable washi from our Stationery collection.",
+        "vi": "Đây là một món băng dính cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 96,
+      "name": {
+        "en": "Stationery Stickers 16",
+        "vi": "Văn hình dán 16"
+      },
+      "price": "$13.80",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stickers from our Stationery collection.",
+        "vi": "Đây là một món hình dán cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 97,
+      "name": {
+        "en": "Stationery Pen 17",
+        "vi": "Văn bút 17"
+      },
+      "price": "$8.80",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1572375992501-44755b4ee3f7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pen from our Stationery collection.",
+        "vi": "Đây là một món bút cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 98,
+      "name": {
+        "en": "Stationery Notebook 18",
+        "vi": "Văn sổ tay 18"
+      },
+      "price": "$21.65",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1568205612837-5e1430ad1224?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable notebook from our Stationery collection.",
+        "vi": "Đây là một món sổ tay cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 99,
+      "name": {
+        "en": "Stationery Washi 19",
+        "vi": "Văn băng dính 19"
+      },
+      "price": "$3.51",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1531346878377-f9be2c47bd80?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable washi from our Stationery collection.",
+        "vi": "Đây là một món băng dính cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 100,
+      "name": {
+        "en": "Stationery Stickers 20",
+        "vi": "Văn hình dán 20"
+      },
+      "price": "$8.70",
+      "category": "stationery",
+      "img": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable stickers from our Stationery collection.",
+        "vi": "Đây là một món hình dán cực kỳ đáng yêu từ bộ sưu tập Văn phòng phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 101,
+      "name": {
+        "en": "Cosmetics Handcream 1",
+        "vi": "Mỹ kem tay 1"
+      },
+      "price": "$17.86",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1611079545465-27a3a0e1c251?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handcream from our Cosmetics collection.",
+        "vi": "Đây là một món kem tay cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 102,
+      "name": {
+        "en": "Cosmetics Perfume 2",
+        "vi": "Mỹ nước hoa 2"
+      },
+      "price": "$20.89",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1599305090598-f547846282f9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable perfume from our Cosmetics collection.",
+        "vi": "Đây là một món nước hoa cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 103,
+      "name": {
+        "en": "Cosmetics Palette 3",
+        "vi": "Mỹ phấn mắt 3"
+      },
+      "price": "$8.03",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1594125311687-0b2a3035543c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable palette from our Cosmetics collection.",
+        "vi": "Đây là một món phấn mắt cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 104,
+      "name": {
+        "en": "Cosmetics Liptint 4",
+        "vi": "Mỹ son môi 4"
+      },
+      "price": "$12.42",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1596462502278-27bfaf41039a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable liptint from our Cosmetics collection.",
+        "vi": "Đây là một món son môi cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 105,
+      "name": {
+        "en": "Cosmetics Handcream 5",
+        "vi": "Mỹ kem tay 5"
+      },
+      "price": "$12.32",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1611079545465-27a3a0e1c251?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handcream from our Cosmetics collection.",
+        "vi": "Đây là một món kem tay cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 106,
+      "name": {
+        "en": "Cosmetics Perfume 6",
+        "vi": "Mỹ nước hoa 6"
+      },
+      "price": "$3.30",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1599305090598-f547846282f9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable perfume from our Cosmetics collection.",
+        "vi": "Đây là một món nước hoa cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 107,
+      "name": {
+        "en": "Cosmetics Palette 7",
+        "vi": "Mỹ phấn mắt 7"
+      },
+      "price": "$3.79",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1594125311687-0b2a3035543c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable palette from our Cosmetics collection.",
+        "vi": "Đây là một món phấn mắt cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 108,
+      "name": {
+        "en": "Cosmetics Liptint 8",
+        "vi": "Mỹ son môi 8"
+      },
+      "price": "$3.35",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1596462502278-27bfaf41039a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable liptint from our Cosmetics collection.",
+        "vi": "Đây là một món son môi cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 109,
+      "name": {
+        "en": "Cosmetics Handcream 9",
+        "vi": "Mỹ kem tay 9"
+      },
+      "price": "$9.36",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1611079545465-27a3a0e1c251?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handcream from our Cosmetics collection.",
+        "vi": "Đây là một món kem tay cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 110,
+      "name": {
+        "en": "Cosmetics Perfume 10",
+        "vi": "Mỹ nước hoa 10"
+      },
+      "price": "$7.61",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1599305090598-f547846282f9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable perfume from our Cosmetics collection.",
+        "vi": "Đây là một món nước hoa cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 111,
+      "name": {
+        "en": "Cosmetics Palette 11",
+        "vi": "Mỹ phấn mắt 11"
+      },
+      "price": "$12.56",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1594125311687-0b2a3035543c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable palette from our Cosmetics collection.",
+        "vi": "Đây là một món phấn mắt cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 112,
+      "name": {
+        "en": "Cosmetics Liptint 12",
+        "vi": "Mỹ son môi 12"
+      },
+      "price": "$7.17",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1596462502278-27bfaf41039a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable liptint from our Cosmetics collection.",
+        "vi": "Đây là một món son môi cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 113,
+      "name": {
+        "en": "Cosmetics Handcream 13",
+        "vi": "Mỹ kem tay 13"
+      },
+      "price": "$21.99",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1611079545465-27a3a0e1c251?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handcream from our Cosmetics collection.",
+        "vi": "Đây là một món kem tay cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 114,
+      "name": {
+        "en": "Cosmetics Perfume 14",
+        "vi": "Mỹ nước hoa 14"
+      },
+      "price": "$22.03",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1599305090598-f547846282f9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable perfume from our Cosmetics collection.",
+        "vi": "Đây là một món nước hoa cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 115,
+      "name": {
+        "en": "Cosmetics Palette 15",
+        "vi": "Mỹ phấn mắt 15"
+      },
+      "price": "$15.35",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1594125311687-0b2a3035543c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable palette from our Cosmetics collection.",
+        "vi": "Đây là một món phấn mắt cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 116,
+      "name": {
+        "en": "Cosmetics Liptint 16",
+        "vi": "Mỹ son môi 16"
+      },
+      "price": "$8.65",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1596462502278-27bfaf41039a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable liptint from our Cosmetics collection.",
+        "vi": "Đây là một món son môi cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 117,
+      "name": {
+        "en": "Cosmetics Handcream 17",
+        "vi": "Mỹ kem tay 17"
+      },
+      "price": "$13.37",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1611079545465-27a3a0e1c251?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handcream from our Cosmetics collection.",
+        "vi": "Đây là một món kem tay cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 118,
+      "name": {
+        "en": "Cosmetics Perfume 18",
+        "vi": "Mỹ nước hoa 18"
+      },
+      "price": "$7.25",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1599305090598-f547846282f9?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable perfume from our Cosmetics collection.",
+        "vi": "Đây là một món nước hoa cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 119,
+      "name": {
+        "en": "Cosmetics Palette 19",
+        "vi": "Mỹ phấn mắt 19"
+      },
+      "price": "$10.11",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1594125311687-0b2a3035543c?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable palette from our Cosmetics collection.",
+        "vi": "Đây là một món phấn mắt cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 120,
+      "name": {
+        "en": "Cosmetics Liptint 20",
+        "vi": "Mỹ son môi 20"
+      },
+      "price": "$16.21",
+      "category": "cosmetics",
+      "img": "https://images.unsplash.com/photo-1596462502278-27bfaf41039a?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable liptint from our Cosmetics collection.",
+        "vi": "Đây là một món son môi cực kỳ đáng yêu từ bộ sưu tập Mỹ phẩm của chúng mình."
+      }
+    },
+    {
+      "id": 121,
+      "name": {
+        "en": "Gifts Keychain 1",
+        "vi": "Quà móc khóa 1"
+      },
+      "price": "$5.88",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keychain from our Gifts collection.",
+        "vi": "Đây là một món móc khóa cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 122,
+      "name": {
+        "en": "Gifts Keyring 2",
+        "vi": "Quà móc treo 2"
+      },
+      "price": "$18.80",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-15545568854b0-a309990520a7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keyring from our Gifts collection.",
+        "vi": "Đây là một món móc treo cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 123,
+      "name": {
+        "en": "Gifts Blindbox 3",
+        "vi": "Quà hộp mù 3"
+      },
+      "price": "$8.20",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable blindbox from our Gifts collection.",
+        "vi": "Đây là một món hộp mù cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 124,
+      "name": {
+        "en": "Gifts Plush 4",
+        "vi": "Quà gấu bông 4"
+      },
+      "price": "$3.37",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable plush from our Gifts collection.",
+        "vi": "Đây là một món gấu bông cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 125,
+      "name": {
+        "en": "Gifts Keychain 5",
+        "vi": "Quà móc khóa 5"
+      },
+      "price": "$21.25",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keychain from our Gifts collection.",
+        "vi": "Đây là một món móc khóa cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 126,
+      "name": {
+        "en": "Gifts Keyring 6",
+        "vi": "Quà móc treo 6"
+      },
+      "price": "$21.30",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-15545568854b0-a309990520a7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keyring from our Gifts collection.",
+        "vi": "Đây là một món móc treo cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 127,
+      "name": {
+        "en": "Gifts Blindbox 7",
+        "vi": "Quà hộp mù 7"
+      },
+      "price": "$21.59",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable blindbox from our Gifts collection.",
+        "vi": "Đây là một món hộp mù cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 128,
+      "name": {
+        "en": "Gifts Plush 8",
+        "vi": "Quà gấu bông 8"
+      },
+      "price": "$22.11",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable plush from our Gifts collection.",
+        "vi": "Đây là một món gấu bông cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 129,
+      "name": {
+        "en": "Gifts Keychain 9",
+        "vi": "Quà móc khóa 9"
+      },
+      "price": "$6.24",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keychain from our Gifts collection.",
+        "vi": "Đây là một món móc khóa cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 130,
+      "name": {
+        "en": "Gifts Keyring 10",
+        "vi": "Quà móc treo 10"
+      },
+      "price": "$12.25",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-15545568854b0-a309990520a7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keyring from our Gifts collection.",
+        "vi": "Đây là một món móc treo cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 131,
+      "name": {
+        "en": "Gifts Blindbox 11",
+        "vi": "Quà hộp mù 11"
+      },
+      "price": "$22.00",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable blindbox from our Gifts collection.",
+        "vi": "Đây là một món hộp mù cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 132,
+      "name": {
+        "en": "Gifts Plush 12",
+        "vi": "Quà gấu bông 12"
+      },
+      "price": "$11.52",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable plush from our Gifts collection.",
+        "vi": "Đây là một món gấu bông cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 133,
+      "name": {
+        "en": "Gifts Keychain 13",
+        "vi": "Quà móc khóa 13"
+      },
+      "price": "$6.28",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keychain from our Gifts collection.",
+        "vi": "Đây là một món móc khóa cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 134,
+      "name": {
+        "en": "Gifts Keyring 14",
+        "vi": "Quà móc treo 14"
+      },
+      "price": "$12.15",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-15545568854b0-a309990520a7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keyring from our Gifts collection.",
+        "vi": "Đây là một món móc treo cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 135,
+      "name": {
+        "en": "Gifts Blindbox 15",
+        "vi": "Quà hộp mù 15"
+      },
+      "price": "$21.80",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable blindbox from our Gifts collection.",
+        "vi": "Đây là một món hộp mù cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 136,
+      "name": {
+        "en": "Gifts Plush 16",
+        "vi": "Quà gấu bông 16"
+      },
+      "price": "$19.80",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable plush from our Gifts collection.",
+        "vi": "Đây là một món gấu bông cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 137,
+      "name": {
+        "en": "Gifts Keychain 17",
+        "vi": "Quà móc khóa 17"
+      },
+      "price": "$21.90",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keychain from our Gifts collection.",
+        "vi": "Đây là một món móc khóa cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 138,
+      "name": {
+        "en": "Gifts Keyring 18",
+        "vi": "Quà móc treo 18"
+      },
+      "price": "$15.82",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-15545568854b0-a309990520a7?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable keyring from our Gifts collection.",
+        "vi": "Đây là một món móc treo cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 139,
+      "name": {
+        "en": "Gifts Blindbox 19",
+        "vi": "Quà hộp mù 19"
+      },
+      "price": "$16.15",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1608248543803-c0adb30fc2c3?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable blindbox from our Gifts collection.",
+        "vi": "Đây là một món hộp mù cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 140,
+      "name": {
+        "en": "Gifts Plush 20",
+        "vi": "Quà gấu bông 20"
+      },
+      "price": "$17.40",
+      "category": "gifts",
+      "img": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable plush from our Gifts collection.",
+        "vi": "Đây là một món gấu bông cực kỳ đáng yêu từ bộ sưu tập Quà tặng của chúng mình."
+      }
+    },
+    {
+      "id": 141,
+      "name": {
+        "en": "Clothing Scarf 1",
+        "vi": "Phụ khăn quàng 1"
+      },
+      "price": "$8.65",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1620916566398-09f1d02c8172?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scarf from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn quàng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 142,
+      "name": {
+        "en": "Clothing Handkerchief 2",
+        "vi": "Phụ khăn tay 2"
+      },
+      "price": "$12.03",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1595341888016-f38b2569e26e?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handkerchief from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn tay cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 143,
+      "name": {
+        "en": "Clothing Belt 3",
+        "vi": "Phụ thắt lưng 3"
+      },
+      "price": "$9.75",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable belt from our Clothing Accessories collection.",
+        "vi": "Đây là một món thắt lưng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 144,
+      "name": {
+        "en": "Clothing Socks 4",
+        "vi": "Phụ tất 4"
+      },
+      "price": "$22.01",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable socks from our Clothing Accessories collection.",
+        "vi": "Đây là một món tất cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 145,
+      "name": {
+        "en": "Clothing Scarf 5",
+        "vi": "Phụ khăn quàng 5"
+      },
+      "price": "$19.69",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1620916566398-09f1d02c8172?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scarf from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn quàng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 146,
+      "name": {
+        "en": "Clothing Handkerchief 6",
+        "vi": "Phụ khăn tay 6"
+      },
+      "price": "$14.47",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1595341888016-f38b2569e26e?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handkerchief from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn tay cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 147,
+      "name": {
+        "en": "Clothing Belt 7",
+        "vi": "Phụ thắt lưng 7"
+      },
+      "price": "$3.86",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable belt from our Clothing Accessories collection.",
+        "vi": "Đây là một món thắt lưng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 148,
+      "name": {
+        "en": "Clothing Socks 8",
+        "vi": "Phụ tất 8"
+      },
+      "price": "$8.50",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable socks from our Clothing Accessories collection.",
+        "vi": "Đây là một món tất cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 149,
+      "name": {
+        "en": "Clothing Scarf 9",
+        "vi": "Phụ khăn quàng 9"
+      },
+      "price": "$22.06",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1620916566398-09f1d02c8172?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scarf from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn quàng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 150,
+      "name": {
+        "en": "Clothing Handkerchief 10",
+        "vi": "Phụ khăn tay 10"
+      },
+      "price": "$16.10",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1595341888016-f38b2569e26e?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handkerchief from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn tay cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 151,
+      "name": {
+        "en": "Clothing Belt 11",
+        "vi": "Phụ thắt lưng 11"
+      },
+      "price": "$7.02",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable belt from our Clothing Accessories collection.",
+        "vi": "Đây là một món thắt lưng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 152,
+      "name": {
+        "en": "Clothing Socks 12",
+        "vi": "Phụ tất 12"
+      },
+      "price": "$4.47",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable socks from our Clothing Accessories collection.",
+        "vi": "Đây là một món tất cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 153,
+      "name": {
+        "en": "Clothing Scarf 13",
+        "vi": "Phụ khăn quàng 13"
+      },
+      "price": "$21.50",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1620916566398-09f1d02c8172?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scarf from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn quàng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 154,
+      "name": {
+        "en": "Clothing Handkerchief 14",
+        "vi": "Phụ khăn tay 14"
+      },
+      "price": "$14.72",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1595341888016-f38b2569e26e?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handkerchief from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn tay cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 155,
+      "name": {
+        "en": "Clothing Belt 15",
+        "vi": "Phụ thắt lưng 15"
+      },
+      "price": "$7.59",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable belt from our Clothing Accessories collection.",
+        "vi": "Đây là một món thắt lưng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 156,
+      "name": {
+        "en": "Clothing Socks 16",
+        "vi": "Phụ tất 16"
+      },
+      "price": "$15.65",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable socks from our Clothing Accessories collection.",
+        "vi": "Đây là một món tất cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 157,
+      "name": {
+        "en": "Clothing Scarf 17",
+        "vi": "Phụ khăn quàng 17"
+      },
+      "price": "$22.21",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1620916566398-09f1d02c8172?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable scarf from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn quàng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 158,
+      "name": {
+        "en": "Clothing Handkerchief 18",
+        "vi": "Phụ khăn tay 18"
+      },
+      "price": "$21.48",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1595341888016-f38b2569e26e?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable handkerchief from our Clothing Accessories collection.",
+        "vi": "Đây là một món khăn tay cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 159,
+      "name": {
+        "en": "Clothing Belt 19",
+        "vi": "Phụ thắt lưng 19"
+      },
+      "price": "$19.43",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable belt from our Clothing Accessories collection.",
+        "vi": "Đây là một món thắt lưng cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 160,
+      "name": {
+        "en": "Clothing Socks 20",
+        "vi": "Phụ tất 20"
+      },
+      "price": "$14.97",
+      "category": "clothing-accessories",
+      "img": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable socks from our Clothing Accessories collection.",
+        "vi": "Đây là một món tất cực kỳ đáng yêu từ bộ sưu tập Phụ kiện thời trang của chúng mình."
+      }
+    },
+    {
+      "id": 161,
+      "name": {
+        "en": "Handmade Needle 1",
+        "vi": "Đồ kim khâu 1"
+      },
+      "price": "$11.09",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1626225010696-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable needle from our Handmade Crafts collection.",
+        "vi": "Đây là một món kim khâu cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 162,
+      "name": {
+        "en": "Handmade Clay 2",
+        "vi": "Đồ đất sét 2"
+      },
+      "price": "$3.01",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1603415175653-b09e03022513?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable clay from our Handmade Crafts collection.",
+        "vi": "Đây là một món đất sét cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 163,
+      "name": {
+        "en": "Handmade Pottery 3",
+        "vi": "Đồ gốm sứ 3"
+      },
+      "price": "$3.38",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1595351298453-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pottery from our Handmade Crafts collection.",
+        "vi": "Đây là một món gốm sứ cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 164,
+      "name": {
+        "en": "Handmade Yarn 4",
+        "vi": "Đồ len 4"
+      },
+      "price": "$6.96",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1528699633788?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable yarn from our Handmade Crafts collection.",
+        "vi": "Đây là một món len cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 165,
+      "name": {
+        "en": "Handmade Needle 5",
+        "vi": "Đồ kim khâu 5"
+      },
+      "price": "$21.08",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1626225010696-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable needle from our Handmade Crafts collection.",
+        "vi": "Đây là một món kim khâu cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 166,
+      "name": {
+        "en": "Handmade Clay 6",
+        "vi": "Đồ đất sét 6"
+      },
+      "price": "$22.02",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1603415175653-b09e03022513?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable clay from our Handmade Crafts collection.",
+        "vi": "Đây là một món đất sét cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 167,
+      "name": {
+        "en": "Handmade Pottery 7",
+        "vi": "Đồ gốm sứ 7"
+      },
+      "price": "$21.55",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1595351298453-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pottery from our Handmade Crafts collection.",
+        "vi": "Đây là một món gốm sứ cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 168,
+      "name": {
+        "en": "Handmade Yarn 8",
+        "vi": "Đồ len 8"
+      },
+      "price": "$8.51",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1528699633788?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable yarn from our Handmade Crafts collection.",
+        "vi": "Đây là một món len cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 169,
+      "name": {
+        "en": "Handmade Needle 9",
+        "vi": "Đồ kim khâu 9"
+      },
+      "price": "$14.59",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1626225010696-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable needle from our Handmade Crafts collection.",
+        "vi": "Đây là một món kim khâu cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 170,
+      "name": {
+        "en": "Handmade Clay 10",
+        "vi": "Đồ đất sét 10"
+      },
+      "price": "$21.39",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1603415175653-b09e03022513?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable clay from our Handmade Crafts collection.",
+        "vi": "Đây là một món đất sét cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 171,
+      "name": {
+        "en": "Handmade Pottery 11",
+        "vi": "Đồ gốm sứ 11"
+      },
+      "price": "$6.82",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1595351298453-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pottery from our Handmade Crafts collection.",
+        "vi": "Đây là một món gốm sứ cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 172,
+      "name": {
+        "en": "Handmade Yarn 12",
+        "vi": "Đồ len 12"
+      },
+      "price": "$16.02",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1528699633788?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable yarn from our Handmade Crafts collection.",
+        "vi": "Đây là một món len cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 173,
+      "name": {
+        "en": "Handmade Needle 13",
+        "vi": "Đồ kim khâu 13"
+      },
+      "price": "$22.04",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1626225010696-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable needle from our Handmade Crafts collection.",
+        "vi": "Đây là một món kim khâu cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 174,
+      "name": {
+        "en": "Handmade Clay 14",
+        "vi": "Đồ đất sét 14"
+      },
+      "price": "$5.49",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1603415175653-b09e03022513?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable clay from our Handmade Crafts collection.",
+        "vi": "Đây là một món đất sét cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 175,
+      "name": {
+        "en": "Handmade Pottery 15",
+        "vi": "Đồ gốm sứ 15"
+      },
+      "price": "$17.87",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1595351298453-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pottery from our Handmade Crafts collection.",
+        "vi": "Đây là một món gốm sứ cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 176,
+      "name": {
+        "en": "Handmade Yarn 16",
+        "vi": "Đồ len 16"
+      },
+      "price": "$17.54",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1528699633788?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable yarn from our Handmade Crafts collection.",
+        "vi": "Đây là một món len cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 177,
+      "name": {
+        "en": "Handmade Needle 17",
+        "vi": "Đồ kim khâu 17"
+      },
+      "price": "$3.79",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1626225010696-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable needle from our Handmade Crafts collection.",
+        "vi": "Đây là một món kim khâu cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 178,
+      "name": {
+        "en": "Handmade Clay 18",
+        "vi": "Đồ đất sét 18"
+      },
+      "price": "$14.03",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1603415175653-b09e03022513?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable clay from our Handmade Crafts collection.",
+        "vi": "Đây là một món đất sét cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 179,
+      "name": {
+        "en": "Handmade Pottery 19",
+        "vi": "Đồ gốm sứ 19"
+      },
+      "price": "$18.74",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1595351298453-653a9cd10313?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable pottery from our Handmade Crafts collection.",
+        "vi": "Đây là một món gốm sứ cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    },
+    {
+      "id": 180,
+      "name": {
+        "en": "Handmade Yarn 20",
+        "vi": "Đồ len 20"
+      },
+      "price": "$10.28",
+      "category": "handmade",
+      "img": "https://images.unsplash.com/photo-1528699633788?q=80&w=800&auto=format&fit=crop",
+      "description": {
+        "en": "This is an adorable yarn from our Handmade Crafts collection.",
+        "vi": "Đây là một món len cực kỳ đáng yêu từ bộ sưu tập Đồ thủ công của chúng mình."
+      }
+    }
+  ],
+  "orders": []
+}
